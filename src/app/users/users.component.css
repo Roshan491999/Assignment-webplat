@@ -1,0 +1,3 @@
+:host ::ng-deep .p-table .p-datatable .p-datatable-wrapper {
+    overflow: auto !important;
+  }

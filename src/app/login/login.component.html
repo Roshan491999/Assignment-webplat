@@ -1,0 +1,39 @@
+<div class="flex justify-content-center align-items-center min-h-screen bg-gray-100">
+    <p-card header="Login" styleClass="w-25rem shadow-4"  [style]="{ width: '400px', height: '300px' }">
+      <form [formGroup]="loginForm" (ngSubmit)="login()" class="p-fluid">
+        <div class="field">
+          <label for="username">Username</label>
+          <input
+            id="username"
+            type="text"
+            pInputText
+            formControlName="username"
+            placeholder="Enter your username"
+            
+          />
+        </div>
+  
+        <div class="field">
+          <label for="password">Password</label>
+          <input
+            id="password"
+            type="password"
+            pInputText
+            formControlName="password"
+        
+            placeholder="Enter your password"
+          />
+        </div>
+  
+        <button
+          pButton
+          type="submit"
+          label="Login"
+          class="mt-8 w-full"
+          [disabled]="loginForm.invalid"
+        ></button>
+      </form>
+    </p-card>
+  </div>
+  <p-toast></p-toast>
+  
